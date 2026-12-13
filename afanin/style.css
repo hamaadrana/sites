@@ -33,7 +33,7 @@ fieldset input:checked+span{border-color:var(--ink);color:var(--ink);font-weight
 @media(max-width:760px){
   nav{display:none}
   section,.paint,.book{align-items:flex-end;justify-content:flex-start;padding-top:52vh;padding-bottom:2.2rem;min-height:100svh}
-  h1{font-size:3.9rem;margin-bottom:.7rem;max-width:7ch}h2{font-size:2.9rem;margin-bottom:.8rem}
+  h1{font-size:3.7rem;margin-bottom:.7rem;max-width:none}h2{font-size:2.9rem;margin-bottom:.8rem}
   .hero p{font-size:1.05rem}.acts{margin-top:1rem}
   .pots{margin:.9rem 0;gap:.6rem}.pots button::before{width:2.8rem;height:2.8rem}
   .book{padding-top:40vh}fieldset{margin-bottom:.8rem;gap:.4rem}fieldset span{padding:.45rem .95rem}

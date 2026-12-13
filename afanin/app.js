@@ -10,7 +10,7 @@ const S = stage({
   fov: 28,
   poses: phone ? {
     hero: { x: 0, y: -1.2, z: 18, shelf: 0, fired: 0, tilt: .2 }, paint: { x: 0, y: -.85, z: 15.5, shelf: 0, fired: 1, tilt: .12 }, say: { x: 0, y: -1.3, z: 19, shelf: 1, fired: 1, tilt: .1 },
-    book: { x: 0, y: -4, z: 27, shelf: 1, fired: 1, tilt: .1 }, visit: { x: 0, y: -1.1, z: 17, shelf: 0, fired: 1, tilt: .2 }
+    book: { x: 0, y: -4.9, z: 29, shelf: 1, fired: 1, tilt: .1 }, visit: { x: 0, y: -1.1, z: 17, shelf: 0, fired: 1, tilt: .2 }
   } : {
     hero: { x: -2, y: .75, z: 10, shelf: 0, fired: 0, tilt: .2 }, paint: { x: 2.1, y: .9, z: 9.9, shelf: 0, fired: 1, tilt: .1 }, say: { x: -2.3, y: 1, z: 12.5, shelf: 1, fired: 1, tilt: .08 },
     book: { x: 2.6, y: 1, z: 12.5, shelf: 1, fired: 1, tilt: .08 }, visit: { x: -2.1, y: .8, z: 10.5, shelf: 0, fired: 1, tilt: .2 }
