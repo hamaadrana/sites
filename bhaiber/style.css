@@ -1,0 +1,33 @@
+:root{--wall:#f3f4f2;--ink:#14161b;--red:#e0182d}
+html,body{background:var(--wall)}
+body{color:var(--ink);font:500 1.15rem/1.5 Barlow,sans-serif;transition:color .4s}
+body.night{color:var(--wall)}
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1.1rem,3.5vw,3rem)}
+.name{font:900 2rem/1 'Big Shoulders Display';text-decoration:none;text-transform:uppercase}
+nav{display:flex;gap:1.6rem;font-weight:700}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+section{min-height:100vh;padding:6rem clamp(1.1rem,3.5vw,3rem)}
+h1,h2{font-family:'Big Shoulders Display';font-weight:900;text-transform:uppercase;line-height:.84;letter-spacing:0}
+h1{font-size:min(35vh,22vw);max-width:3.2em}
+h2{font-size:clamp(4rem,10.4vw,10.4rem);line-height:.9;margin-bottom:1.6rem}
+.cut{min-height:100svh;display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-block:5rem 2rem}
+form{width:17.5rem;flex:none}
+fieldset{display:flex;margin-bottom:1.2rem}legend{font-weight:700;margin-bottom:.35rem}
+fieldset label{flex:1}
+fieldset span{display:block;text-align:center;padding:.7rem .2rem;font-weight:700;background:#fff;border:2px solid var(--ink);margin-left:-2px}
+fieldset span:hover{background:#ffdfe2}
+fieldset input:checked+span{background:var(--ink);color:#fff}
+.btn{display:block;text-align:center;background:var(--red);color:#fff;font:900 1.75rem/1 'Big Shoulders Display';text-transform:uppercase;text-decoration:none;padding:1.15rem 1rem 1.05rem;margin-top:1.7rem;margin-left:-2px;transition:background .2s}
+.btn:hover{background:var(--ink)}.hint{margin-top:.7rem;font-size:1rem}
+.chair{min-height:135vh;display:flex;align-items:center}.chair .copy{max-width:56rem}.chair p{max-width:25rem;font-size:1.3rem}
+.say{min-height:120vh;display:flex;align-items:center;justify-content:flex-end}.say .copy{width:min(44rem,62vw)}
+blockquote{margin-bottom:2.2rem}blockquote p{font:900 clamp(2.2rem,4.3vw,4.3rem)/1 'Big Shoulders Display';margin-bottom:.6rem}cite{font-style:normal}
+.rate{font-weight:700}
+.visit{display:flex;align-items:center}.visit .copy{max-width:48rem}.big{font-size:1.4rem;margin-bottom:.8rem;font-weight:700}.small{font-size:.95rem;margin-top:2rem}
+@media(max-width:760px){
+  nav{display:none}
+  .cut{flex-direction:column;align-items:stretch;justify-content:flex-end;gap:0;padding:4.2rem 1.1rem 1.4rem;min-height:100svh}
+  h1{font-size:25vw;position:absolute;top:4.4rem;left:1.1rem;max-width:none}
+  form{width:auto;margin:0 -1.1rem -1.4rem;padding:1rem 1.1rem 1.4rem;background:var(--wall);pointer-events:auto}fieldset{margin-bottom:.55rem;align-items:center}legend{float:left;width:4.4rem;margin:0}fieldset span{padding:.5rem .2rem}
+  .btn{margin-top:.9rem;padding:.95rem 1rem .85rem;font-size:1.6rem}.hint{margin-top:.5rem;font-size:.95rem}
+  .chair,.say,.visit{align-items:flex-end;padding-bottom:3rem}.say .copy{width:100%}h2{font-size:17.5vw}
+}

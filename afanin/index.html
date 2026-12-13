@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Afanin Art Studio | Pottery in Amman</title>
+<meta name="description" content="Pottery and painting sessions in Amman, for beginners, couples, friends and kids. Shape a pot here, then come and make a real one.">
+<meta name="theme-color" content="#eef1f4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M11 3h10l-1 5q8 4 8 12 0 6-6 9H10q-6-3-6-9 0-8 8-12z' fill='%23fff' stroke='%232342c4' stroke-width='2.5'/%3E%3Cpath d='M5 19q5 5 11 0t11 0' stroke='%232342c4' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#book">Skip to booking</a>
+<header><a class="name" href="#top">Afanin</a><nav aria-label="Main"><a href="#paint">Paint it</a><a href="#book">Book a session</a><a href="#visit">Find us</a></nav></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <div class="copy">
+      <h1>Go on, pull the clay</h1>
+      <p>Drag the pot <span class="t-mouse">in or out</span><span class="t-touch">left or right</span> at any height. That's how it works on our wheel too, only wetter.</p>
+      <div class="acts"><a class="btn" href="#paint">Now paint it</a><button class="plain" id="again" type="button">Start with a new lump</button></div>
+    </div>
+  </section>
+  <section class="paint" id="paint" data-key="paint">
+    <div class="copy">
+      <h2>Keep the brush still and let the pot turn</h2>
+      <p>Pick a colour and draw straight onto your pot.</p>
+      <div class="pots" role="group" aria-label="Paint colour">
+        <button type="button" data-c="#2342c4" aria-pressed="true">Cobalt</button><button type="button" data-c="#1f8a63" aria-pressed="false">Green</button><button type="button" data-c="#f0b91e" aria-pressed="false">Yellow</button><button type="button" data-c="#d6452f" aria-pressed="false">Red</button><button type="button" data-c="#1d1d24" aria-pressed="false">Black</button>
+      </div>
+      <button class="plain" id="wipe" type="button">Wipe it clean</button>
+    </div>
+  </section>
+  <section class="say" data-key="say">
+    <div class="copy">
+      <h2>You'll forget your phone for two hours</h2>
+      <blockquote><p>The perfect after work activity to get out of your head.</p><cite>Laure Venier, Google</cite></blockquote>
+      <blockquote><p>So calm, peaceful, and relaxing.</p><cite>aya elnasr, Google</cite></blockquote>
+      <p class="rate">5.0 from 403 Google reviews</p>
+    </div>
+  </section>
+  <section class="book" id="book" data-key="book">
+    <form id="form">
+      <h2>Who's coming?</h2>
+      <fieldset><legend>It's for</legend>
+        <label><input type="radio" name="who" value="just me"><span>Just me</span></label>
+        <label><input type="radio" name="who" value="a couple" checked><span>The two of us</span></label>
+        <label><input type="radio" name="who" value="a group of friends"><span>Friends</span></label>
+        <label><input type="radio" name="who" value="kids"><span>Kids</span></label>
+      </fieldset>
+      <fieldset><legend>We'd like to</legend>
+        <label><input type="radio" name="what" value="make pottery" checked><span>Make pottery</span></label>
+        <label><input type="radio" name="what" value="paint"><span>Paint</span></label>
+        <label><input type="radio" name="what" value="try both"><span>Try both</span></label>
+      </fieldset>
+      <fieldset><legend>When</legend>
+        <label><input type="radio" name="when" value="on a weekday"><span>Weekday</span></label>
+        <label><input type="radio" name="when" value="after work" checked><span>After work</span></label>
+        <label><input type="radio" name="when" value="at the weekend"><span>Weekend</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/962798820522">Ask for a time on WhatsApp</a>
+      <p class="hint">Never touched clay? Most people haven't. A teacher sits with you.</p>
+    </form>
+  </section>
+  <section class="visit" id="visit" data-key="visit">
+    <div class="copy">
+      <h2>The wheel is warm</h2>
+      <p class="big">Tuesday to Sunday, 10 AM to 10 PM<br>Closed on Monday</p>
+      <p class="big"><a href="https://www.google.com/maps/search/?api=1&query=Afanin+Art+Studio+Amman" target="_blank" rel="noopener">Ibn Asaker Street, Amman</a><br><a href="tel:+962798820522">+962 7 9882 0522</a></p>
+      <p class="small">Concept website, built with details from the business's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fluffies Pet Stop Clinic | Doha</title>
+<meta name="description" content="Vet clinic and grooming for cats and dogs in Ras Abou Aboud, Doha. Brush the dog, then book your own pet in on WhatsApp.">
+<meta name="theme-color" content="#8fd3f5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%238fd3f5'/%3E%3Cg fill='%23173a5e'%3E%3Cellipse cx='16' cy='21' rx='7' ry='6'/%3E%3Ccircle cx='7' cy='14' r='3'/%3E%3Ccircle cx='13' cy='8' r='3.2'/%3E%3Ccircle cx='20' cy='8' r='3.2'/%3E%3Ccircle cx='26' cy='14' r='3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chango&family=Figtree:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#book">Skip to booking</a>
+<header><a class="name" href="#top">Fluffies</a><nav aria-label="Main"><a href="#care">What we do</a><a href="#book">Book</a><a href="#visit">Find us</a></nav></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <div class="copy">
+      <h1>Brush me</h1>
+      <p><span class="t-mouse">Move your cursor over the fluff.</span><span class="t-touch">Stroke the fluff with your finger.</span> Good boys keep still. This one tries.</p>
+      <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+      <p id="mood" aria-live="polite">Very scruffy</p>
+    </div>
+  </section>
+  <section class="care" id="care" data-key="care">
+    <div class="copy">
+      <h2>Vet and groomer, same door</h2>
+      <p>Bring them in for a check-up and take them home clean. One trip, one car ride, one very good treat.</p>
+      <div class="swap" role="group" aria-label="Choose a pet"><button type="button" data-pet="dog" aria-pressed="true">Dog</button><button type="button" data-pet="cat" aria-pressed="false">Cat</button></div>
+    </div>
+  </section>
+  <section class="book" id="book" data-key="book">
+    <form id="form">
+      <h2>Who are we seeing?</h2>
+      <label class="text">Their name<input type="text" name="name" maxlength="24" autocomplete="off" placeholder="Biscuit"></label>
+      <fieldset><legend>They're a</legend>
+        <label><input type="radio" name="pet" value="dog" checked><span>Dog</span></label>
+        <label><input type="radio" name="pet" value="cat"><span>Cat</span></label>
+        <label><input type="radio" name="pet" value="small pet"><span>Something smaller</span></label>
+      </fieldset>
+      <fieldset><legend>And they need</legend>
+        <label><input type="checkbox" name="need" value="a check-up" checked><span>A check-up</span></label>
+        <label><input type="checkbox" name="need" value="vaccinations"><span>Vaccinations</span></label>
+        <label><input type="checkbox" name="need" value="grooming"><span>Grooming</span></label>
+        <label><input type="checkbox" name="need" value="some advice"><span>Advice</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/97450628858">Ask for a time on WhatsApp</a>
+      <p class="hint">If it's an emergency, call <a href="tel:+97450628858">+974 5062 8858</a> instead.</p>
+    </form>
+  </section>
+  <section class="visit" id="visit" data-key="visit">
+    <div class="copy">
+      <h2>See you soon</h2>
+      <p class="big">Saturday to Thursday, 10 AM to 10 PM<br>Friday, message us first</p>
+      <p class="big"><a href="https://www.google.com/maps/search/?api=1&query=Fluffies+Pet+Stop+Clinic+Doha" target="_blank" rel="noopener">Building 48, Street 210, Ras Abou Aboud, Doha</a></p>
+      <p class="rate">4.8 from 220 Google reviews</p>
+      <p class="small">Concept website, built with details from the business's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

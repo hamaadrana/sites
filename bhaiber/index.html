@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bhaiber Gents Salon | Al Barsha 1, Dubai</title>
+<meta name="description" content="Barber in Al Barsha 1, Dubai, open till midnight. Pick your fade in 3D and send it to the chair on WhatsApp.">
+<meta name="theme-color" content="#f3f4f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M0 12L32-4v9L0 21zM0 30L32 14v9L0 39z' fill='%23e0182d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#cut">Skip to the fade picker</a>
+<header><a class="name" href="#top">Bhaiber</a><nav aria-label="Main"><a href="#cut">Pick your fade</a><a href="#chair">The chair</a><a href="#visit">Find us</a></nav></header>
+<main id="top">
+  <section class="cut" id="cut" data-key="cut">
+    <h1>Pick your fade</h1>
+    <form id="form">
+      <fieldset><legend>Fade</legend>
+        <label><input type="radio" name="fade" value="low"><span>Low</span></label>
+        <label><input type="radio" name="fade" value="mid" checked><span>Mid</span></label>
+        <label><input type="radio" name="fade" value="high"><span>High</span></label>
+      </fieldset>
+      <fieldset><legend>On top</legend>
+        <label><input type="radio" name="top" value="buzzed"><span>Buzzed</span></label>
+        <label><input type="radio" name="top" value="short"><span>Short</span></label>
+        <label><input type="radio" name="top" value="long" checked><span>Long</span></label>
+      </fieldset>
+      <fieldset><legend>Beard</legend>
+        <label><input type="radio" name="beard" value="clean shaven"><span>None</span></label>
+        <label><input type="radio" name="beard" value="short beard" checked><span>Short</span></label>
+        <label><input type="radio" name="beard" value="full beard"><span>Full</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/971556913050">Show this to the barber</a>
+      <p class="hint">Opens WhatsApp. Drag the head to check the back.</p>
+    </form>
+  </section>
+  <section class="chair" id="chair" data-key="chair">
+    <div class="copy">
+      <h2>You talk. He listens. Then he cuts.</h2>
+      <p>Haircuts, fades, beard trims and a head massage that will make you forget the traffic on Sheikh Zayed Road.</p>
+    </div>
+  </section>
+  <section class="say" data-key="say">
+    <div class="copy">
+      <blockquote><p>The staff were professional, friendly, and welcoming.</p><cite>lounis lounis am, Google</cite></blockquote>
+      <blockquote><p>I’ve been getting my haircuts from Vishal for over a year now, and he’s definitely my go-to barber.</p><cite>Mikel Barro, Google</cite></blockquote>
+      <p class="rate">4.9 from 534 Google reviews</p>
+    </div>
+  </section>
+  <section class="visit" id="visit" data-key="visit">
+    <div class="copy">
+      <h2>Open till midnight</h2>
+      <p class="big">Every day, 10 AM to 12 AM</p>
+      <p class="big"><a href="https://www.google.com/maps/search/?api=1&query=Bhaiber+Gents+Salon+Al+Barsha+1+Dubai" target="_blank" rel="noopener">Arabian Gulf Building, Street 11, Al Barsha 1, Dubai</a></p>
+      <p class="big"><a href="tel:+971556913050">+971 55 691 3050</a></p>
+      <p class="small">Concept website, built with details from the business's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

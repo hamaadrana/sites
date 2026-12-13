@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EVOKE Coffee House & Roastery | Amman</title>
+<meta name="description" content="Speciality coffee, roasted and brewed on Mecca Street, Amman. Open until after midnight.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='11' ry='15' fill='%236b3d1f' transform='rotate(25 16 16)'/%3E%3Cpath d='M20 3q-9 12-8 26' stroke='%23ebddb0' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@500;700;900&family=Changa:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#order">Skip to ordering</a>
+<header><a class="name" href="#top">EVOKE <span lang="ar">إڤوك</span></a><nav aria-label="Main"><a href="#brew">How we brew</a><a href="#order">Your cup</a><a href="#visit">Find us</a></nav></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <h1>It starts out green</h1>
+    <div class="roast">
+      <p id="stage" aria-live="polite"></p>
+      <label for="heat">Drag to roast</label>
+      <input id="heat" type="range" min="0" max="100" value="0" aria-valuetext="Green">
+      <output for="heat" id="temp">20°C</output>
+    </div>
+  </section>
+  <section class="brew" id="brew" data-key="brew">
+    <div class="copy">
+      <h2>Then we slow down</h2>
+      <p>On the V60, hot water goes over fresh grounds by hand, in circles. A little first, so the coffee can breathe. Then the rest, without rushing.</p>
+      <p>About three minutes later you can taste where the bean came from.</p>
+    </div>
+  </section>
+  <section class="order" id="order" data-key="order">
+    <form id="form">
+      <h2>What are you having?</h2>
+      <fieldset><legend>Coffee</legend>
+        <label><input type="radio" name="cup" value="a V60" checked><span>V60</span></label>
+        <label><input type="radio" name="cup" value="an espresso"><span>Espresso</span></label>
+        <label><input type="radio" name="cup" value="a latte"><span>Latte</span></label>
+        <label><input type="radio" name="cup" value="something cold"><span>Something cold</span></label>
+        <label><input type="radio" name="cup" value="a bag of beans"><span>Beans to take home</span></label>
+      </fieldset>
+      <fieldset><legend>Roast</legend>
+        <label><input type="radio" name="roast" value="light"><span>Light</span></label>
+        <label><input type="radio" name="roast" value="medium" checked><span>Medium</span></label>
+        <label><input type="radio" name="roast" value="dark"><span>Dark</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/962791005011">Ask us on WhatsApp</a>
+      <p id="say" aria-live="polite"></p>
+    </form>
+  </section>
+  <section class="people" data-key="people">
+    <div class="copy">
+      <h2>Stay as long as you like</h2>
+      <blockquote><p>The best coffee in Amman and such a perfect study spot!</p><cite>Joud, Google</cite></blockquote>
+      <blockquote><p>Great service and high quality product, highly recommended.</p><cite>Ammar Alhashash, Google</cite></blockquote>
+      <p class="rate">4.7 from 772 Google reviews</p>
+    </div>
+  </section>
+  <section class="visit" id="visit" data-key="visit">
+    <div class="copy">
+      <h2>Mecca Street, till after midnight</h2>
+      <p>Saturday to Thursday, 7:10 AM to 12:15 AM<br>Friday, 8:35 AM to 12:15 AM</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=EVOKE+Speciality+Coffee+Roasters+Mecca+St+Amman" target="_blank" rel="noopener">Mecca Street, Amman, Jordan</a></p>
+      <p><a href="tel:+962791005011">+962 7 9100 5011</a> &nbsp; <a href="https://www.instagram.com/evoke.jo/" target="_blank" rel="noopener">Instagram</a></p>
+      <p class="small">Concept website, built with details from the business's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

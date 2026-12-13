@@ -1,0 +1,41 @@
+:root{--wall:#eef1f4;--ink:#2342c4;--text:#22283c}
+html,body{background:var(--wall)}
+body{color:var(--text);font:400 1.12rem/1.6 'Nunito Sans',sans-serif}
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1.1rem,4vw,3.5rem)}
+.name{font:400 2.3rem/1 'Caveat Brush';color:var(--ink);text-decoration:none}
+nav{display:flex;gap:1.7rem;font-weight:700}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+section{min-height:100vh;display:flex;align-items:center;padding:6rem clamp(1.1rem,7vw,7rem)}
+h1,h2{font-family:'Caveat Brush';font-weight:400;color:var(--ink);line-height:.88}
+h1{font-size:clamp(4.2rem,10.5vw,10rem);max-width:5.5ch;margin-bottom:1.6rem}
+h2{font-size:clamp(3rem,6.2vw,5.8rem);margin-bottom:1.4rem}
+.copy{max-width:30rem}.hero .copy{max-width:38rem}.hero p{max-width:24rem;font-size:1.2rem}
+.acts{display:flex;flex-wrap:wrap;gap:1rem 1.6rem;align-items:center;margin-top:1.7rem}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;padding:.95rem 1.7rem;border-radius:48% 52% 46% 54%/60% 52% 48% 40%;transition:border-radius .4s}
+.btn:hover{border-radius:54% 46% 52% 48%/46% 58% 42% 54%}
+.plain{background:none;border:0;font-weight:700;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+.t-touch{display:none}@media(hover:none){.t-touch{display:inline}.t-mouse{display:none}}
+.paint{justify-content:flex-end;min-height:130vh}
+.pots{display:flex;flex-wrap:wrap;gap:.9rem 1.1rem;margin:1.5rem 0 1.3rem}
+.pots button{background:none;border:0;cursor:pointer;font-weight:700;font-size:1rem;display:grid;justify-items:center;gap:.3rem}
+.pots button::before{content:"";width:3.3rem;height:3.3rem;border-radius:50%;background:radial-gradient(circle at 50% 46%,var(--c) 0 52%,#fff 54% 66%,#d5dae0 68%);box-shadow:0 .25rem .5rem #22283c30;transition:transform .2s}
+.pots button:hover::before{transform:translateY(-3px)}
+.pots button[aria-pressed=true]::before{outline:3px solid var(--ink);outline-offset:3px}
+.say{min-height:120vh}
+blockquote{margin-bottom:1.4rem}blockquote p{font-size:1.4rem;line-height:1.35;font-weight:700}cite{font-style:normal}
+.rate{font-weight:700;color:var(--ink)}
+.book{justify-content:flex-end}form{width:min(29rem,100%)}
+fieldset{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}legend{font-weight:700;margin-bottom:.35rem}
+fieldset span{display:block;background:#fff;padding:.6rem 1.15rem;border-radius:1.6rem 1.3rem 1.7rem 1.2rem;border:2px solid #fff}
+fieldset span:hover{border-color:#2342c466}
+fieldset input:checked+span{border-color:var(--ink);color:var(--ink);font-weight:700}
+.book .btn{margin-top:.4rem}.hint{margin-top:1rem}
+.big{font-size:1.35rem;margin-bottom:1rem}.small{font-size:.92rem;margin-top:2rem}
+@media(max-width:760px){
+  nav{display:none}
+  section,.paint,.book{align-items:flex-end;justify-content:flex-start;padding-top:52vh;padding-bottom:2.2rem;min-height:100svh}
+  h1{font-size:3.9rem;margin-bottom:.7rem;max-width:7ch}h2{font-size:2.9rem;margin-bottom:.8rem}
+  .hero p{font-size:1.05rem}.acts{margin-top:1rem}
+  .pots{margin:.9rem 0;gap:.6rem}.pots button::before{width:2.8rem;height:2.8rem}
+  .book{padding-top:40vh}fieldset{margin-bottom:.8rem;gap:.4rem}fieldset span{padding:.45rem .95rem}
+  blockquote p{font-size:1.2rem}
+}

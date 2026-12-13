@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADRES Turkish Gents Salon | Al Barsha, Dubai</title>
+<meta name="description" content="Turkish haircuts, hot towel shaves and hammam in Al Barsha, Dubai. Build your visit and send it on WhatsApp.">
+<meta name="theme-color" content="#12357e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312357e'/%3E%3Cpath d='M16 2l4 8 8-4-4 8 8 4-9 2 3 8-8-4-2 6-3-7-8 3 4-8-8-3 9-3-3-8 7 4z' fill='%23f7f9f5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23d8432b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#plan">Skip to planning a visit</a>
+<header><a class="name" href="#top">Adres</a><nav aria-label="Main"><a href="#shave">The shave</a><a href="#hammam">Hammam</a><a href="#plan">Plan a visit</a><a href="#visit">Find us</a></nav></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <div class="niche">
+      <h1>Hoş geldin, abi</h1>
+      <p>Welcome, brother. Sit down, the tea is coming. This is a Turkish barber shop in Al Barsha, and we have time for you.</p>
+      <a class="btn" href="#plan">Plan your visit</a>
+    </div>
+  </section>
+  <section class="shave" id="shave" data-key="shave">
+    <div class="niche">
+      <h2>A shave the long way</h2>
+      <ol>
+        <li><b>Hot towel</b> until your shoulders drop.</li>
+        <li><b>Warm lather,</b> worked in with a brush.</li>
+        <li><b>The straight razor,</b> slowly, twice.</li>
+        <li><b>Kolonya</b> to finish. It stings, then it doesn't.</li>
+      </ol>
+    </div>
+  </section>
+  <section class="hammam" id="hammam" data-key="hammam">
+    <div class="niche">
+      <h2>Then stay for the hammam</h2>
+      <p>Hot water from a brass bowl, a proper scrub, and a massage if you want one. You'll walk out lighter.</p>
+      <blockquote><p>The Turkish bath is the best I've been to.</p><cite>Moe Ayad, Google</cite></blockquote>
+    </div>
+  </section>
+  <section class="old" data-key="old">
+    <div class="niche">
+      <h2>People don't leave us</h2>
+      <blockquote><p>Best Gents Salon in Dubai. I’m a customer of 10 years and never changing.</p><cite>Serhat Akgun, Google</cite></blockquote>
+      <blockquote><p>For Turkish people like me, finding the right barber is serious business.</p><cite>Babur Yazici, a regular for over 8 years</cite></blockquote>
+      <p class="rate">4.8 from 1,011 Google reviews</p>
+    </div>
+  </section>
+  <section class="plan" id="plan" data-key="plan">
+    <form class="niche" id="form">
+      <h2>What will it be?</h2>
+      <fieldset><legend>Choose as many as you like</legend>
+        <label><input type="checkbox" name="s" value="a haircut" data-o="scissors" checked><span>Haircut</span></label>
+        <label><input type="checkbox" name="s" value="a beard trim" data-o="scissors"><span>Beard trim</span></label>
+        <label><input type="checkbox" name="s" value="a hot towel shave" data-o="razor"><span>Hot towel shave</span></label>
+        <label><input type="checkbox" name="s" value="a head shave" data-o="razor"><span>Head shave</span></label>
+        <label><input type="checkbox" name="s" value="the hammam" data-o="bowl"><span>Hammam</span></label>
+        <label><input type="checkbox" name="s" value="a massage" data-o="bowl"><span>Massage</span></label>
+        <label><input type="checkbox" name="s" value="a manicure" data-o="scissors"><span>Manicure</span></label>
+      </fieldset>
+      <fieldset><legend>When</legend>
+        <label><input type="radio" name="w" value="today" checked><span>Today</span></label>
+        <label><input type="radio" name="w" value="tomorrow"><span>Tomorrow</span></label>
+        <label><input type="radio" name="w" value="this week"><span>This week</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/971504261841">Send it on WhatsApp</a>
+    </form>
+  </section>
+  <section class="visit" id="visit" data-key="visit">
+    <div class="niche">
+      <h2>You know the address</h2>
+      <p class="big"><a href="https://www.google.com/maps/search/?api=1&query=ADRES+Turkish+Gents+Salon+Al+Raha+Building+Al+Barsha+Dubai" target="_blank" rel="noopener">Shop 4, Al Raha Building, Al Barsha First, Dubai</a></p>
+      <p class="big">Every day 9 AM to 10 PM<br>Friday from 10:30 AM</p>
+      <p class="big"><a href="tel:+971504261841">+971 50 426 1841</a></p>
+      <p class="small">Concept website, built with details from the business's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
