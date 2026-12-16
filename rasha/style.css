@@ -1,0 +1,41 @@
+:root{--deep:#10372b;--lime:#c5e86c;--terra:#c8693f;--cream:#f2f0e4}
+html,body{background:var(--deep)}
+body{color:var(--cream);font:400 1.08rem/1.6 'DM Sans','Readex Pro',sans-serif}
+[lang=ar] body{font-family:'Readex Pro','DM Sans',sans-serif}
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;gap:1.6rem;padding:1rem clamp(1.1rem,3.5vw,3rem)}
+.name{font:800 1.9rem/1 Syne,sans-serif;text-decoration:none;margin-inline-end:auto;letter-spacing:-.03em}.name span{color:var(--lime)}
+nav{display:flex;gap:.4rem;font-weight:500}nav a{text-decoration:none;padding:.3rem .9rem;border-radius:99px;border:1px solid #f2f0e433}nav a:hover{background:var(--lime);color:var(--deep)}
+#lang{background:var(--lime);color:var(--deep);border:0;border-radius:99px;padding:.32rem 1rem;font-weight:700;cursor:pointer}
+section{min-height:100vh;padding:6.5rem clamp(1.1rem,5vw,5rem)}
+h1,h2{font-family:Syne,sans-serif;font-weight:800;line-height:.92;letter-spacing:-.04em}
+[lang=ar] h1,[lang=ar] h2{font-family:'Readex Pro';font-weight:700;letter-spacing:0;line-height:1.25}
+h1{font-size:clamp(3.6rem,10vw,10rem);max-width:9ch}
+h2{font-size:clamp(2.4rem,4.6vw,4.2rem);margin-bottom:1.2rem}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding-top:7rem;padding-bottom:2.5rem}
+.row{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap}
+.lede{max-width:24rem}
+.btn{display:inline-block;background:var(--lime);color:var(--deep);text-decoration:none;font-weight:700;padding:.85rem 1.6rem;border-radius:99px;transition:transform .2s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.glass{background:#f2f0e414;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #f2f0e430;border-radius:1.6rem;padding:2rem}
+.pick{display:flex;align-items:center;justify-content:flex-end;min-height:125vh}
+form{width:min(29rem,100%)}
+fieldset{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
+legend{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;margin-bottom:.4rem;color:var(--lime)}[lang=ar] legend{letter-spacing:0;font-size:.95rem}
+fieldset span{display:block;padding:.4rem 1rem;border-radius:99px;border:1px solid #f2f0e455;font-weight:500}
+fieldset span:hover{border-color:var(--lime)}
+fieldset input:checked+span{background:var(--cream);color:var(--deep);border-color:var(--cream)}
+.fact{min-height:3.2em;margin-bottom:1rem;font-size:1rem;opacity:.9}
+.small{font-size:.92rem;opacity:.8;margin-top:.9rem}
+.care{display:flex;align-items:center;min-height:120vh}.care .copy{max-width:30rem}
+.tips{list-style:none;display:grid;gap:1.2rem}.tips li{display:grid;grid-template-columns:6.5rem 1fr;gap:1rem;border-top:1px solid #f2f0e433;padding-top:1rem}.tips b{font:800 1.2rem Syne;color:var(--lime)}[lang=ar] .tips b{font-family:'Readex Pro'}
+.love{display:flex;align-items:center;justify-content:flex-end;min-height:120vh}.love .copy{max-width:32rem}
+blockquote{margin-bottom:1.3rem}blockquote p{font:600 1.7rem/1.2 Syne,sans-serif;letter-spacing:-.02em}[lang=ar] blockquote p{font:600 1.4rem/1.6 'Readex Pro'}
+cite{font-style:normal;color:var(--lime);font-size:.9rem}
+.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:1.2rem}.pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:1rem;background:#1d4a3b}
+.visit{display:flex;align-items:center}.visit .copy{max-width:32rem}.visit p{font-size:1.15rem}
+@media(max-width:760px){
+  nav{display:none}
+  .hero{padding-top:6rem}
+  .pick,.care,.love,.visit{align-items:flex-end;padding-top:42vh}
+  .glass{padding:1.2rem}
+}

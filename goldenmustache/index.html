@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Golden Mustache Barbershop for Men | Kuwait</title>
+<meta name="description" content="Haircuts, beard work and facials in Kuwait, every day from 10 AM to 11 PM. Book your chair on WhatsApp.">
+<meta name="theme-color" content="#0b0a08">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0a08'/%3E%3Cpath d='M16 16q-5-5-10-1q-3 3 0 4q1-3 4-1q3 2 6-2q3 4 6 2q3-2 4 1q3-1 0-4q-5-4-10 1z' fill='%23d4af37'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600;0,800;1,600&family=Manrope:wght@400;600;700&family=Scheherazade+New:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#book" data-t="skip">Skip to booking</a>
+<header><a class="name" href="#top">Golden Mustache <span>قولدن موستاش</span></a><nav aria-label="Main"><a href="#menu" data-t="navMenu">Services</a><a href="#book" data-t="navBook">Book</a><a href="#visit" data-t="navVisit">Visit</a></nav><button id="lang" type="button">عربي</button></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <p class="est" data-t="est">Barbershop for men · Kuwait</p>
+    <h1 data-t="h1">Sharp since day one</h1>
+    <p class="lede" data-t="lede">Quick, careful cuts in a small, comfortable shop. Regulars have been coming back since 2018.</p>
+  </section>
+  <section class="menu" id="menu" data-key="menu">
+    <div class="board">
+      <h2 data-t="h2menu">The chair</h2>
+      <ul>
+        <li><b data-t="m1">Haircut</b><i></i><span data-t="m1d">Fade, classic or scissor cut</span></li>
+        <li><b data-t="m2">Beard</b><i></i><span data-t="m2d">Trim, shape and hot towel</span></li>
+        <li><b data-t="m3">Facial</b><i></i><span data-t="m3d">Cleanse and treatment</span></li>
+        <li><b data-t="m4">The full works</b><i></i><span data-t="m4d">Cut, beard and facial</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="book" id="book" data-key="book">
+    <form id="form">
+      <h2 data-t="h2book">Book your chair</h2>
+      <fieldset><legend data-t="legWhat">Service</legend>
+        <label><input type="radio" name="what" value="c" checked><span data-t="m1">Haircut</span></label>
+        <label><input type="radio" name="what" value="b"><span data-t="m2">Beard</span></label>
+        <label><input type="radio" name="what" value="f"><span data-t="m3">Facial</span></label>
+        <label><input type="radio" name="what" value="a"><span data-t="m4">The full works</span></label>
+      </fieldset>
+      <fieldset><legend data-t="legWhen">When</legend>
+        <label><input type="radio" name="when" value="t" checked><span data-t="wToday">Today</span></label>
+        <label><input type="radio" name="when" value="m"><span data-t="wTom">Tomorrow</span></label>
+        <label><input type="radio" name="when" value="w"><span data-t="wWeek">This week</span></label>
+      </fieldset>
+      <fieldset><legend data-t="legWho">Barber</legend>
+        <label><input type="radio" name="who" value="a" checked><span data-t="bAbbas">Abbas</span></label>
+        <label><input type="radio" name="who" value="n"><span data-t="bAny">Whoever is free</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/96551772221" data-t="send">Book on WhatsApp</a>
+    </form>
+  </section>
+  <section class="love" data-key="love">
+    <div class="copy">
+      <h2 data-t="h2love">“Ask for Abbas”</h2>
+      <blockquote><p data-t="q1">“Been going there since 2018. Honestly best barbershop I have been to. The facial treatment is superb.”</p><cite data-t="cite">Google review</cite></blockquote>
+      <blockquote><p data-t="q2">“Nice, cozy place with professional barbers. Abbas did a nice job cutting my hair as I wanted and very quick.”</p><cite data-t="cite">Google review</cite></blockquote>
+      <div class="pics" id="pics"></div>
+    </div>
+  </section>
+  <section class="visit" id="visit" data-key="visit">
+    <div class="copy">
+      <h2 data-t="h2visit">Every day, 10 AM to 11 PM</h2>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=29.3678645,48.0098705" target="_blank" rel="noopener" data-t="addr">Street 98, Kuwait</a> · <a href="tel:+96551772221" dir="ltr">+965 5177 2221</a></p>
+      <p class="small" data-t="note">Concept website, built with details from the barbershop's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

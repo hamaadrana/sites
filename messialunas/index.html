@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Messialunas | Bollería argentina y café de especialidad, València</title>
+<meta name="description" content="Medialunas, alfajores y facturas recién horneadas, con café de especialidad. Plaza Profesor Tamarit Olmos, València.">
+<meta name="theme-color" content="#74acdf">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 22Q16 0 28 22Q22 14 16 14Q10 14 4 22z' fill='%23e0a24a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#desayuno" data-t="skip">Ir al pedido</a>
+<header><a class="name" href="#top">Messialunas</a><nav aria-label="Main"><a href="#desayuno" data-t="navOrder">Encargar</a><a href="#cafe" data-t="navCafe">Café</a><a href="#visita" data-t="navVisit">Visitar</a></nav><button id="lang" type="button">English</button></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <p class="tag" data-t="tag">Bollería artesanal argentina · València</p>
+    <h1 data-t="h1">Medialunas calentitas, como en Buenos Aires</h1>
+    <p class="lede" data-t="lede">Recién salidas del horno, con un café de especialidad al lado. En El Llano del Real.</p>
+  </section>
+  <section class="desayuno" id="desayuno" data-key="desayuno">
+    <form id="form">
+      <h2 data-t="h2order">Armá tu desayuno</h2>
+      <fieldset><legend data-t="legMl">Medialunas</legend>
+        <label><input type="radio" name="ml" value="2"><span>2</span></label>
+        <label><input type="radio" name="ml" value="6" checked><span data-t="half">½ docena</span></label>
+        <label><input type="radio" name="ml" value="12"><span data-t="dozen">1 docena</span></label>
+      </fieldset>
+      <fieldset><legend data-t="legExtra">Y además</legend>
+        <label><input type="radio" name="ex" value="alf" checked><span data-t="xAlf">Alfajores</span></label>
+        <label><input type="radio" name="ex" value="fac"><span data-t="xFac">Facturas</span></label>
+        <label><input type="radio" name="ex" value="no"><span data-t="xNo">Nada más</span></label>
+      </fieldset>
+      <fieldset><legend data-t="legCafe">Café</legend>
+        <label><input type="radio" name="cafe" value="c" checked><span data-t="cCortado">Cortado</span></label>
+        <label><input type="radio" name="cafe" value="l"><span data-t="cLatte">Con leche</span></label>
+        <label><input type="radio" name="cafe" value="f"><span data-t="cFiltro">De filtro</span></label>
+        <label><input type="radio" name="cafe" value="n"><span data-t="cNo">Sin café</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/34614540465" data-t="send">Encargar por WhatsApp</a>
+      <p class="small" data-t="sold">Los findes vuelan. Encargá y te las guardamos.</p>
+    </form>
+  </section>
+  <section class="cafe" id="cafe" data-key="cafe">
+    <div class="copy">
+      <h2 data-t="h2cafe">Y el café, de especialidad</h2>
+      <p data-t="cafeTx">Porque una medialuna así se merece algo mejor que un café cualquiera. Te lo preparamos al momento.</p>
+    </div>
+  </section>
+  <section class="love" data-key="love">
+    <div class="copy">
+      <p class="stars">★★★★★ <span data-t="rate">5,0 en 134 reseñas de Google</span></p>
+      <blockquote><p data-t="q1">“Authentic Argentinian croissants, just like I remember them from when I was a kid.”</p><cite data-t="cite">Reseña de Google</cite></blockquote>
+      <blockquote><p data-t="q2">“Their butter croissants: 10 out of 10. I wanted a 3rd but couldn't handle it.”</p><cite data-t="cite">Reseña de Google</cite></blockquote>
+      <div class="pics" id="pics"></div>
+    </div>
+  </section>
+  <section class="visita" id="visita" data-key="visita">
+    <div class="copy">
+      <h2 data-t="h2visit">Plaza Profesor Tamarit Olmos, 17</h2>
+      <table>
+        <tr><th data-t="dWF">Miércoles a viernes</th><td>7:30 – 14:00</td></tr>
+        <tr><th data-t="dSat">Sábado</th><td>8:00 – 13:00</td></tr>
+        <tr><th data-t="dSun">Domingo</th><td>9:00 – 13:00</td></tr>
+        <tr><th data-t="dMT">Lunes y martes</th><td data-t="closed">Cerrado</td></tr>
+      </table>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Messialunas+Pl.+Prof.+Tamarit+Olmos+17+Valencia" target="_blank" rel="noopener" data-t="addr">El Llano del Real, 46010 València</a> · <a href="tel:+34614540465">+34 614 54 04 65</a> · <a href="https://www.instagram.com/messialunasvlc/" target="_blank" rel="noopener">Instagram</a></p>
+      <p class="small" data-t="note">Web de concepto, hecha con la información pública del local.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

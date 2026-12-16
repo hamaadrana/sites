@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barbercar | Barbería clásica, Calle de Castellón 5, València</title>
+<meta name="description" content="Barbería de tres generaciones en el Ensanche de València. Dos sillones, corte clásico, barba y navaja. Pide cita por WhatsApp.">
+<meta name="theme-color" content="#151515">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23efe4cf'/%3E%3Cpath d='M4 22L26 8' stroke='%23151515' stroke-width='5'/%3E%3Cpath d='M14 16L28 26' stroke='%23b8913f' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:wght@400;600;800&family=Courier+Prime&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#cita" data-t="skip">Ir a pedir cita</a>
+<header><a class="name" href="#top">Barbercar</a><nav aria-label="Main"><a href="#oficio" data-t="navStory">El oficio</a><a href="#cita" data-t="navBook">Cita</a><a href="#visita" data-t="navVisit">Dónde</a></nav><button id="lang" type="button">English</button></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <p class="since" data-t="since">Barbería clásica · Ensanche, València</p>
+    <h1 data-t="h1">Tres generaciones. Dos sillones.</h1>
+    <p class="lede" data-t="lede">Un local diminuto en la Calle de Castellón donde el corte se hace con calma, tijera y navaja.</p>
+  </section>
+  <section class="oficio" id="oficio" data-key="oficio">
+    <ol class="gens">
+      <li><b>I</b><h3 data-t="g1h">El abuelo</h3><p data-t="g1">Empezó el oficio: corte clásico, raya al lado y navaja.</p></li>
+      <li><b>II</b><h3 data-t="g2h">El padre</h3><p data-t="g2">Siguió con las mismas manos y los mismos clientes, y con sus hijos.</p></li>
+      <li><b>III</b><h3 data-t="g3h">Hoy</h3><p data-t="g3">Fades, barbas y cortes de siempre, en el mismo sillón de barbero.</p></li>
+    </ol>
+  </section>
+  <section class="cita" id="cita" data-key="cita">
+    <form id="form">
+      <h2 data-t="h2book">Pide tu cita</h2>
+      <fieldset><legend data-t="legSvc">Servicio</legend>
+        <label><input type="radio" name="svc" value="c" checked><span data-t="sCut">Corte</span></label>
+        <label><input type="radio" name="svc" value="b"><span data-t="sBeard">Barba</span></label>
+        <label><input type="radio" name="svc" value="cb"><span data-t="sBoth">Corte y barba</span></label>
+        <label><input type="radio" name="svc" value="k"><span data-t="sKid">Corte niño</span></label>
+      </fieldset>
+      <fieldset><legend data-t="legDay">Cuándo</legend>
+        <label><input type="radio" name="day" value="h" checked><span data-t="dToday">Hoy</span></label>
+        <label><input type="radio" name="day" value="m"><span data-t="dTom">Mañana</span></label>
+        <label><input type="radio" name="day" value="s"><span data-t="dSat">El sábado</span></label>
+      </fieldset>
+      <fieldset><legend data-t="legTime">Hora</legend>
+        <label><input type="radio" name="time" value="am" checked><span data-t="tAm">Por la mañana</span></label>
+        <label><input type="radio" name="time" value="pm"><span data-t="tPm">Por la tarde</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/34633172555" data-t="send">Pedir cita por WhatsApp</a>
+      <p class="small" data-t="walkin">¿Pasas por la zona? Entra y pregunta: si hay hueco, te atendemos.</p>
+    </form>
+  </section>
+  <section class="dicen" data-key="dicen">
+    <div class="copy">
+      <h2 data-t="h2say">Lo que dicen</h2>
+      <blockquote><p data-t="q1">“The talent is like watching artists.”</p><cite data-t="cite">Reseña de Google</cite></blockquote>
+      <blockquote><p data-t="q2">“Asked for a classical-Spanish haircut, and got it with lots of personal care and attention!”</p><cite data-t="cite">Reseña de Google</cite></blockquote>
+      <p class="rate" data-t="rate">4,9 en 435 reseñas de Google</p>
+      <div class="pics" id="pics"></div>
+    </div>
+  </section>
+  <section class="visita" id="visita" data-key="visita">
+    <div class="copy">
+      <h2 data-t="h2visit">Calle de Castellón, 5</h2>
+      <table>
+        <tr><th data-t="dMon">Lunes</th><td>10:00 – 20:30</td></tr>
+        <tr><th data-t="dTF">Martes a viernes</th><td>9:30 – 20:30</td></tr>
+        <tr><th data-t="dSatH">Sábado</th><td>9:00 – 14:00</td></tr>
+        <tr><th data-t="dSun">Domingo</th><td data-t="closed">Cerrado</td></tr>
+      </table>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Barbercar+Calle+de+Castell%C3%B3n+5+Valencia" target="_blank" rel="noopener" data-t="addr">Ensanche, 46004 València</a> · <a href="tel:+34633172555">+34 633 17 25 55</a></p>
+      <p class="small" data-t="note">Web de concepto, hecha con la información pública de la barbería.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

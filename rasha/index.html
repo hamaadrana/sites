@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rasha Flowers &amp; Plants | Um Al Hassam, Manama</title>
+<meta name="description" content="Plants, flowers and same-day bouquets on Um Al Hassam Avenue, Manama. Pick a plant in 3D and order on WhatsApp.">
+<meta name="theme-color" content="#10372b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 30V14' stroke='%2310372b' stroke-width='2'/%3E%3Cpath d='M16 16C4 14 4 2 16 2c12 0 12 12 0 14z' fill='%2334a853'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Sans:wght@400;500;700&family=Readex+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#pick" data-t="skip">Skip to choosing a plant</a>
+<header><a class="name" href="#top">rasha<span>.</span></a><nav aria-label="Main"><a href="#pick" data-t="navPick">Plants</a><a href="#care" data-t="navCare">Care</a><a href="#visit" data-t="navVisit">Visit</a></nav><button id="lang" type="button">عربي</button></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <h1 data-t="h1">Bring something alive home</h1>
+    <div class="row"><p class="lede" data-t="lede">Flowers &amp; plants on Um Al Hassam Avenue, Manama. Bouquets at short notice, and the odd out-of-the-box request too.</p><a class="btn" href="#pick" data-t="cta">Find your plant</a></div>
+  </section>
+  <section class="pick" id="pick" data-key="pick">
+    <form id="form" class="glass">
+      <h2 data-t="h2pick">Which one is yours?</h2>
+      <fieldset><legend data-t="legPlant">Plant</legend>
+        <label><input type="radio" name="plant" value="monstera" checked><span data-t="pMon">Monstera</span></label>
+        <label><input type="radio" name="plant" value="snake"><span data-t="pSnake">Snake plant</span></label>
+        <label><input type="radio" name="plant" value="succ"><span data-t="pSucc">Succulent trio</span></label>
+      </fieldset>
+      <p id="fact" class="fact" aria-live="polite"></p>
+      <fieldset><legend data-t="legHow">How</legend>
+        <label><input type="radio" name="how" value="p" checked><span data-t="hPick">I'll pick it up</span></label>
+        <label><input type="radio" name="how" value="d"><span data-t="hDel">Deliver it</span></label>
+        <label><input type="radio" name="how" value="g"><span data-t="hGift">Deliver as a gift</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/97339641175" data-t="send">Ask on WhatsApp</a>
+      <p class="small" data-t="also">Want flowers instead? Tell us the occasion on WhatsApp and we'll make the bouquet.</p>
+    </form>
+  </section>
+  <section class="care" id="care" data-key="care">
+    <div class="copy">
+      <h2 data-t="h2care">Keep it happy</h2>
+      <ul class="tips">
+        <li><b data-t="t1h">Light</b><span data-t="t1">Bright, but not the afternoon sun through glass. Bahrain summers are strong.</span></li>
+        <li><b data-t="t2h">Water</b><span data-t="t2">Push a finger into the soil. Dry two knuckles deep? Water. Still damp? Wait.</span></li>
+        <li><b data-t="t3h">Air</b><span data-t="t3">AC dries leaves out. A quick mist now and then helps.</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="love" data-key="love">
+    <div class="copy">
+      <h2 data-t="h2love">People notice the care</h2>
+      <blockquote><p data-t="q1">“Prepared a lovely bouquet at a short notice. Amazing.”</p><cite data-t="cite">Google review</cite></blockquote>
+      <blockquote><p data-t="q2">“Even out of the box requests of mine are being acknowledged and accepted.”</p><cite data-t="cite">Google review</cite></blockquote>
+      <div class="pics" id="pics"></div>
+    </div>
+  </section>
+  <section class="visit" id="visit" data-key="visit">
+    <div class="copy glass">
+      <h2 data-t="h2visit">Um Al Hassam Avenue</h2>
+      <p data-t="hrs">Saturday to Thursday 8 AM to 10 PM, Friday 9 AM to 10 PM</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Rasha+Flower+W.L.L.+Um+Al+Hassam+Manama" target="_blank" rel="noopener" data-t="addr">Um Al Hassam Ave, Manama, Bahrain</a></p>
+      <p><a href="tel:+97339641175" dir="ltr">+973 3964 1175</a> · <a href="https://linktr.ee/rashaflowers" target="_blank" rel="noopener">Linktree</a></p>
+      <p class="small" data-t="note">Concept website, built with details from the shop's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sourdough Oman | Artisan bakery on 18th November St, Muscat</title>
+<meta name="description" content="Slow sourdough, fresh bakes and good coffee on 18th November Street, Muscat. Open every day 7 AM to 10 PM.">
+<meta name="theme-color" content="#2a1d15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='18' rx='14' ry='11' fill='%238b4a22'/%3E%3Cpath d='M7 15q9-8 18 2' stroke='%23f4efe6' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Kufi+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#reserve" data-t="skip">Skip to reserving a loaf</a>
+<header><a class="name" href="#top">Sourdough <i>Oman</i></a><nav aria-label="Main"><a href="#slow" data-t="navSlow">How it's made</a><a href="#reserve" data-t="navRes">Reserve</a><a href="#visit" data-t="navVisit">Visit</a></nav><button id="lang" type="button">عربي</button></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <p class="kicker" data-t="kicker">Artisan bakery &amp; café · Muscat</p>
+    <h1 data-t="h1">Bread that takes its <i>time</i></h1>
+    <p class="lede" data-t="lede">Flour, water, salt and a starter we feed every day. That's all. The rest is patience.</p>
+  </section>
+  <section class="slow" id="slow" data-key="slow">
+    <div class="steps">
+      <p class="count"><span id="num">01</span> / 05</p>
+      <h2 id="step" aria-live="polite"></h2>
+      <p id="stepText"></p>
+      <div class="bar"><i id="bar"></i></div>
+    </div>
+  </section>
+  <section class="reserve" id="reserve" data-key="reserve">
+    <form id="form">
+      <h2 data-t="h2res">Keep one for me</h2>
+      <p data-t="resLede">Bread sells out. Tell us what you'd like and when you'll come by, and we'll put it aside.</p>
+      <fieldset><legend data-t="legWhat">What</legend>
+        <label><input type="radio" name="what" value="loaf" checked><span data-t="wLoaf">A sourdough loaf</span></label>
+        <label><input type="radio" name="what" value="two"><span data-t="wTwo">Two loaves</span></label>
+        <label><input type="radio" name="what" value="sweet"><span data-t="wSweet">Something sweet</span></label>
+      </fieldset>
+      <fieldset><legend data-t="legWhen">When</legend>
+        <label><input type="radio" name="when" value="m" checked><span data-t="nMorning">Morning</span></label>
+        <label><input type="radio" name="when" value="a"><span data-t="nAfter">Afternoon</span></label>
+        <label><input type="radio" name="when" value="e"><span data-t="nEve">Evening</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/96896173040" data-t="send">Ask on WhatsApp</a>
+    </form>
+  </section>
+  <section class="cafe" data-key="cafe">
+    <div class="copy">
+      <h2 data-t="h2cafe">Stay for a coffee</h2>
+      <blockquote><p data-t="q1">“Every time I visit, the vibe just lifts my mood. It’s cosy, warm.”</p><cite data-t="cite">Google review</cite></blockquote>
+      <p class="rate" data-t="rate">4.5 stars from 523 Google reviews</p>
+      <div class="pics" id="pics"></div>
+    </div>
+  </section>
+  <section class="visit" id="visit" data-key="visit">
+    <div class="copy">
+      <h2 data-t="h2visit">18th November Street</h2>
+      <p data-t="hours">Every day, 7 AM to 10 PM</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=SOURDOUGH+OMAN+Artisan+Bakery+Muscat" target="_blank" rel="noopener" data-t="addr">432 18th November St, Muscat</a></p>
+      <p><a href="tel:+96896173040" dir="ltr">+968 9617 3040</a> · <a href="https://www.instagram.com/sourdough_om/" target="_blank" rel="noopener">Instagram</a></p>
+      <p class="small" data-t="note">Concept website, built with details from the bakery's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

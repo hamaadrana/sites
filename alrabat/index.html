@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al Rabat Flowers, Gifts &amp; Chocolate | Bowsher, Muscat</title>
+<meta name="description" content="Fresh bouquets, gift wrapping and chocolates in Bowsher, Muscat. Design your bouquet in 3D and order it on WhatsApp.">
+<meta name="theme-color" content="#7a1f2b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='13' r='9' fill='%23c2185b'/%3E%3Cpath d='M16 6q5 4 0 9q-5-5 0-9' fill='%23f48fb1'/%3E%3Cpath d='M16 22v9' stroke='%232e7d32' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Karla:wght@400;600;700&family=El+Messiri:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#make" data-t="skip">Skip to the bouquet maker</a>
+<header><a class="name" href="#top">Al Rabat <small data-t="sub">Flowers · Gifts · Chocolate</small></a><nav aria-label="Main"><a href="#make" data-t="navMake">Make a bouquet</a><a href="#gifts" data-t="navGifts">Gifts</a><a href="#visit" data-t="navVisit">Visit</a></nav><button id="lang" type="button">عربي</button></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <h1 data-t="h1">A bouquet exactly the way you want it</h1>
+    <p class="lede" data-t="lede">Fresh flowers, chocolate and careful gift wrapping in Bowsher, Muscat. Tell us who it's for, and we'll do the rest.</p>
+  </section>
+  <section class="make" id="make" data-key="make">
+    <form id="form">
+      <h2 data-t="h2make">Make your bouquet</h2>
+      <fieldset><legend data-t="legFl">Roses</legend>
+        <label><input type="radio" name="fl" value="red" checked><span><i style="background:#b3122e"></i><b data-t="rRed">Red</b></span></label>
+        <label><input type="radio" name="fl" value="blush"><span><i style="background:#f4a7b9"></i><b data-t="rBlush">Blush pink</b></span></label>
+        <label><input type="radio" name="fl" value="white"><span><i style="background:#f6f1ea"></i><b data-t="rWhite">White</b></span></label>
+        <label><input type="radio" name="fl" value="mix"><span><i style="background:conic-gradient(#b3122e 0 33%,#f4a7b9 0 66%,#f6c445 0)"></i><b data-t="rMix">A happy mix</b></span></label>
+      </fieldset>
+      <fieldset><legend data-t="legSize">Size</legend>
+        <label><input type="radio" name="size" value="7"><span><b data-t="z7">Small</b></span></label>
+        <label><input type="radio" name="size" value="13" checked><span><b data-t="z13">Medium</b></span></label>
+        <label><input type="radio" name="size" value="21"><span><b data-t="z21">Grand</b></span></label>
+      </fieldset>
+      <fieldset><legend data-t="legWrap">Wrapping</legend>
+        <label><input type="radio" name="wrap" value="#c8a27a" checked><span><b data-t="wKraft">Kraft paper</b></span></label>
+        <label><input type="radio" name="wrap" value="#1c1c1f"><span><b data-t="wBlack">Black</b></span></label>
+        <label><input type="radio" name="wrap" value="#f7d6df"><span><b data-t="wPink">Soft pink</b></span></label>
+      </fieldset>
+      <label class="choc"><input type="checkbox" id="choc" checked><span data-t="choc">Add a box of chocolates</span></label>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/96894456955" data-t="send">Order it on WhatsApp</a>
+    </form>
+  </section>
+  <section class="gifts" id="gifts" data-key="gifts">
+    <div class="copy">
+      <h2 data-t="h2gifts">Big gift? We'll wrap it.</h2>
+      <p data-t="gifts">Bring us the present, however large or oddly shaped, and we'll wrap it with ribbon and a card. Pick up a box of chocolates on the way out.</p>
+    </div>
+  </section>
+  <section class="love" data-key="love">
+    <div class="copy">
+      <h2 data-t="h2love">Better than the big shops</h2>
+      <blockquote><p data-t="q1">“The flowers are always fresh and there are many options. He always prepares a bouquet exactly as I want it.”</p><cite data-t="cite">Google review</cite></blockquote>
+      <blockquote><p data-t="q2">“Fresh and nicely decorated flowers, super tasty chocolates and a super nice atmosphere.”</p><cite data-t="cite">Google review</cite></blockquote>
+      <p class="rate" data-t="rate">4.8 stars from 99 Google reviews</p>
+      <div class="pics" id="pics"></div>
+    </div>
+  </section>
+  <section class="visit" id="visit" data-key="visit">
+    <div class="copy">
+      <h2 data-t="h2visit">Open 8 AM to 11 PM, every day</h2>
+      <p data-t="fri">Fridays from 8:30 AM</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Al+rabat+Flowers+gifts+and+chocolate+Muscat" target="_blank" rel="noopener" data-t="addr">Bowsher, Al Ghubrah, Muscat</a> · <a href="tel:+96894456955" dir="ltr">+968 9445 6955</a></p>
+      <p class="small" data-t="note">Concept website, built with details from the shop's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
