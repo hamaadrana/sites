@@ -1,0 +1,47 @@
+:root{--ink:#111;--red:#e3262b;--paper:#f4f2ee;--line:#1111}
+html,body{background:var(--paper)}
+body{color:var(--ink);font:400 1.05rem/1.55 Inter,system-ui,sans-serif}
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;gap:1.6rem;padding:1rem clamp(1.1rem,4vw,3.5rem);backdrop-filter:blur(10px);background:#f4f2eecc;border-bottom:1px solid var(--line)}
+.name{margin-inline-end:auto;text-decoration:none;font:500 1.05rem Archivo;letter-spacing:.01em}.name b{font-weight:800;font-stretch:125%;background:var(--ink);color:#fff;padding:.1rem .45rem;margin-right:.35rem}
+nav{display:flex;gap:1.4rem;font-weight:600;font-size:.95rem}nav a{text-decoration:none}nav a:hover{color:var(--red)}
+.call{background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:.5rem 1rem;border-radius:99px}
+section{min-height:100vh;padding:7rem clamp(1.1rem,6vw,6rem) 4rem}
+h1,h2{font-family:Archivo,sans-serif;font-weight:800;font-stretch:72%;line-height:.92;letter-spacing:-.01em}
+h1{font-size:clamp(3.2rem,7.6vw,7.4rem);max-width:8.5ch;text-transform:uppercase}
+h2{font-size:clamp(2.2rem,4vw,3.6rem);margin-bottom:1rem;text-transform:uppercase}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:1.3rem}
+.kicker{display:flex;align-items:center;gap:.6rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px #e3262b33;animation:p 2s infinite}@keyframes p{50%{box-shadow:0 0 0 9px #e3262b00}}
+.lede{max-width:31rem;font-size:1.15rem}
+.cta{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font:800 1.15rem Archivo;font-stretch:90%;text-transform:uppercase;letter-spacing:.04em;padding:.95rem 1.6rem;border-radius:99px;transition:background .2s,transform .2s}
+.btn:hover{background:var(--red);transform:translateY(-2px)}
+.link{font-weight:600}
+.card{background:#fff;padding:2.2rem;max-width:30rem;border-radius:1.2rem;box-shadow:0 2rem 4rem -1.5rem #0003;border:1px solid var(--line)}
+.card.wide{max-width:38rem}
+.num{font:800 .9rem Archivo;color:var(--red);letter-spacing:.2em;margin-bottom:.6rem}
+.hint{margin-top:1rem;font-size:.9rem;color:#666}
+.swap{display:flex;align-items:center;min-height:170vh}
+.swap .card{position:sticky;top:30vh}
+.jobs{display:flex;align-items:center;justify-content:flex-end;min-height:120vh}
+.list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.6rem;counter-reset:n}
+.list li{border-top:2px solid var(--ink);padding-top:.6rem}.list b{display:block;font:800 1.2rem Archivo;font-stretch:80%;text-transform:uppercase}.list span{font-size:.95rem;color:#444}
+.reviews{display:flex;align-items:center;min-height:120vh}
+blockquote{font-size:1.15rem;line-height:1.4;margin-bottom:1.1rem;padding-left:1rem;border-left:3px solid var(--red)}
+.quote{display:flex;align-items:center;justify-content:flex-end;min-height:110vh}
+form{width:min(32rem,100%);background:var(--ink);color:#fff;padding:2.2rem;border-radius:1.2rem}
+form .btn{background:var(--red);width:100%;text-align:center}form .btn:hover{background:#fff;color:var(--ink)}
+.sub{color:#ccc;margin-bottom:1.2rem}
+fieldset{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.1rem}legend{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:#aaa;margin-bottom:.5rem}
+fieldset span{display:block;padding:.45rem .9rem;border:1px solid #fff5;border-radius:99px;font-size:.95rem}
+fieldset input:checked+span{background:#fff;color:var(--ink)}
+.f{display:flex;flex-direction:column;gap:.35rem;margin-bottom:1.4rem}.f span{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:#aaa}
+.f input{background:transparent;border:0;border-bottom:2px solid #fff6;padding:.5rem 0;color:#fff;font-size:1.2rem}
+.small{font-size:.85rem;color:#aaa;margin-top:.9rem}
+@media(max-width:760px){
+  nav{display:none}.name{font-size:.95rem}
+  .hero{justify-content:flex-start;padding-top:7.5rem}
+  .swap,.jobs,.reviews{align-items:flex-end;padding:50vh .8rem 2rem}.swap .card{position:static}
+  .quote{padding:30vh .8rem 2rem}.card,form{padding:1.4rem}
+  .list{grid-template-columns:1fr}
+}
