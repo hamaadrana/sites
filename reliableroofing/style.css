@@ -1,0 +1,39 @@
+:root{--g:#1f3b2d;--cream:#f4efe4;--brass:#b08d57;--ink:#1d2621}
+html,body{background:var(--cream)}
+body{color:var(--ink);font:400 1.02rem/1.6 'Work Sans',system-ui,sans-serif}
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;gap:1.4rem;padding:1rem clamp(1rem,4vw,3rem);background:#f4efe4e8;backdrop-filter:blur(8px);border-bottom:1px solid #b08d5755}
+.name{text-decoration:none;font:600 1.45rem 'Playfair Display',serif;color:var(--g)}.name i{font-weight:500;color:var(--brass)}
+.where{margin-inline-end:auto;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:#6b6f66}
+.call{background:var(--g);color:var(--cream);text-decoration:none;padding:.55rem 1.1rem;font-weight:600}
+section{min-height:100vh;padding:7rem clamp(1.1rem,6vw,6rem) 4rem}
+h1,h2{font-family:'Playfair Display',serif;font-weight:600;line-height:1.04;color:var(--g)}
+h1{font-size:clamp(2.6rem,5.8vw,5.2rem);max-width:12ch}h1 i,h2 i{font-weight:500;color:var(--brass)}
+h2{font-size:clamp(1.9rem,3.2vw,2.7rem);margin-bottom:.8rem}
+.hero{display:flex;flex-direction:column;justify-content:center;gap:1.2rem}
+.small-caps{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);font-weight:600}
+.lede{max-width:31rem;font-size:1.1rem}
+.cta{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}.rate b{font:600 1.5rem 'Playfair Display';color:var(--g);margin-right:.3rem}
+.btn{display:inline-block;background:var(--g);color:var(--cream);text-decoration:none;font-weight:600;padding:1rem 1.8rem;outline:1px solid var(--g);outline-offset:4px;transition:outline-offset .2s}
+.btn:hover{outline-offset:7px}
+.card{background:#fbf8f1f2;padding:2.2rem;max-width:28rem;border:1px solid #b08d5766;box-shadow:0 1.6rem 3rem -1.8rem #1f3b2d66}.card.wide{max-width:40rem}
+.slates{display:flex;align-items:center;justify-content:flex-end;min-height:180vh}.slates .card{position:sticky;top:20vh}
+.ticks{list-style:none;margin-top:1rem}.ticks li{padding:.45rem 0 .45rem 2rem;position:relative;border-top:1px solid #1f3b2d1a;color:#8a8d85;transition:color .4s}
+.ticks li:before{content:'';position:absolute;left:0;top:.6rem;width:1.1rem;height:1.1rem;border:1.5px solid #b08d57;border-radius:50%;transition:.4s}
+.ticks li.on{color:var(--ink)}.ticks li.on:before{background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8l3 3 5-6' fill='none' stroke='%23f4efe4' stroke-width='2'/%3E%3C/svg%3E") center/80% no-repeat;border-color:var(--g)}
+.jobs{display:flex;align-items:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.6rem}.two b{display:block;font:600 1.15rem 'Playfair Display';color:var(--g)}
+.reviews{display:flex;align-items:center;justify-content:flex-end}
+blockquote{font:500 1.15rem/1.4 'Playfair Display',serif;font-style:italic;padding:.8rem 0;border-top:1px solid #b08d5744}
+.quote{display:flex;align-items:center}
+form{width:min(31rem,100%);background:#fbf8f1;padding:2.2rem;border:1px solid #b08d5766;box-shadow:0 1.6rem 3rem -1.8rem #1f3b2d88}
+fieldset{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}legend,.f span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#6b6f66;margin-bottom:.5rem}
+fieldset span{display:block;padding:.45rem .95rem;border:1px solid var(--g)}
+fieldset input:checked+span{background:var(--g);color:var(--cream)}
+.f{display:flex;flex-direction:column;margin-bottom:1.4rem}.f input{border:0;border-bottom:1px solid var(--g);background:transparent;padding:.4rem 0;font-size:1.15rem}
+form .btn{width:100%;text-align:center}.small{font-size:.84rem;color:#6b6f66;margin-top:.9rem}
+@media(max-width:760px){
+  .where{display:none}.name{margin-inline-end:auto}
+  .hero{justify-content:flex-start;padding-top:7rem;background:linear-gradient(180deg,var(--cream) 74%,#f4efe400 92%)}
+  .slates,.jobs,.reviews{align-items:flex-end;padding:55vh .8rem 2rem}.slates .card{position:static}
+  .quote{padding:30vh .8rem 2rem}.card,form{padding:1.4rem}.two{grid-template-columns:1fr}
+}
