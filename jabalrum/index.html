@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jabal Rum Camp | Bubble tents in Wadi Rum, Jordan</title>
+<meta name="description" content="Sleep in a bubble tent under the Wadi Rum sky. Bedouin hospitality, dinner at camp, red sandstone all around. Book directly on WhatsApp.">
+<meta name="theme-color" content="#1a0b14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 26a12 12 0 0 1 24 0z' fill='%23ff8a5c' opacity='.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#book">Skip to booking</a>
+<header><a class="name" href="#top">JABAL RUM <i>camp</i></a><nav aria-label="Main"><a href="#bubble">Bubble tents</a><a href="#book">Book</a><a href="#find">Find us</a></nav></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <p class="kick">Wadi Rum · Jordan</p>
+    <h1>Fall asleep looking at the Milky Way.</h1>
+    <p class="lede">Clear bubble tents in the middle of the red desert. Bedouin dinner, quiet nights, and the whole sky above your bed.</p>
+  </section>
+  <section class="bubble" id="bubble" data-key="bubble">
+    <div class="glass">
+      <h2>Why a bubble?</h2>
+      <p>The walls are see-through, so you get the stars without sleeping outside in the cold. Wadi Rum has some of the darkest skies in the Middle East.</p>
+      <div class="stats"><div><b>428</b>Google reviews</div><div><b>360°</b>desert view</div><div><b>0</b>city lights</div></div>
+    </div>
+  </section>
+  <section class="book" id="book" data-key="book">
+    <form id="form" class="glass">
+      <h2>Book with us, not a website</h2>
+      <fieldset><legend>Stay in</legend>
+        <label><input type="radio" name="t" value="a bubble tent" checked><span>Bubble tent</span></label>
+        <label><input type="radio" name="t" value="a regular room"><span>Regular room</span></label>
+      </fieldset>
+      <div class="row">
+        <label class="f"><span>Date</span><input type="date" id="date"></label>
+        <label class="f"><span>Nights</span><select id="nights"><option>1</option><option>2</option><option>3</option></select></label>
+        <label class="f"><span>Guests</span><input type="number" id="guests" min="1" max="60" value="2"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="jeep"><span>Ask about a jeep tour too</span></label>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/962777500567">Message us on WhatsApp</a>
+      <p class="small" id="say" aria-live="polite"></p>
+      <p class="small">Coming with a group or a school trip? Put the number in and we'll sort it out.</p>
+    </form>
+  </section>
+  <section class="said" id="said" data-key="said">
+    <div class="glass">
+      <h2>From our guests</h2>
+      <blockquote>“The rooms were clean, comfortable, and well organized, and the atmosphere was absolutely amazing.”</blockquote>
+      <blockquote>“Breathtaking desert views, clean and comfortable accommodations, and authentic Bedouin hospitality.”</blockquote>
+      <div class="pics" id="pics"></div>
+    </div>
+  </section>
+  <section class="find" id="find" data-key="find">
+    <div class="glass">
+      <h2>Getting to camp</h2>
+      <p>Drive or take the bus to Wadi Rum Village. From there it's a short ride into the desert and we'll tell you where to meet.</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Jabal+Rum+Camp+Wadi+Rum" target="_blank" rel="noopener">Google Maps</a> · <a href="tel:+962777500567">+962 77 750 0567</a> · <a href="https://www.facebook.com/share/16v9rFh23P/" target="_blank" rel="noopener">Facebook</a></p>
+      <p class="small">Concept website, built with details from the camp's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

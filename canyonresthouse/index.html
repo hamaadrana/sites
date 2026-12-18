@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canyon Rest House | Jebel Shams, Oman</title>
+<meta name="description" content="A stone guest house in traditional Omani style at the top of Jebel Shams, near the canyon rim and the Balcony Walk. Big rooms, a kitchen, cool mountain air. Book directly on WhatsApp.">
+<meta name="theme-color" content="#7a3e22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 L10 8 L16 18 L22 6 L30 26z' fill='%23b5552c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#book">Skip to booking</a>
+<header><a class="name" href="#top">Canyon Rest House</a><nav aria-label="Main"><a href="#house">The house</a><a href="#book">Book</a><a href="#guests">Guests</a><a href="#find">Find us</a></nav><span class="alt" title="Altitude">≈ 2,000 m</span></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <p class="kicker">Jebel Shams · Al Hamra · Oman</p>
+    <h1>Sleep at the edge of Oman's <em>Grand Canyon</em></h1>
+    <p class="lede">A stone guest house built the old Omani way, up where the air is cool, a short drive from the canyon rim and the start of the Balcony Walk.</p>
+    <p class="hint">↓ Scroll down into the canyon</p>
+  </section>
+  <section class="house" id="house" data-key="house">
+    <div class="card">
+      <h2>Two houses, plenty of room</h2>
+      <ul class="facts">
+        <li><b>Main house</b>Large rooms with huge, comfy beds. Space to spread out your hiking kit.</li>
+        <li><b>The small house at the back</b>Two bedrooms, a double and two singles. Good for families, and extra mattresses if you need them.</li>
+        <li><b>Your own kitchen</b>Cook dinner after a long day on the trail.</li>
+        <li><b>Cool all year</b>When Muscat and Dubai are baking, it's fresh up here.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="book" id="book" data-key="book">
+    <form id="form">
+      <h2>Book straight with the owner</h2>
+      <p class="sub">Choose your dates and we'll open WhatsApp with your request written out. No booking fees.</p>
+      <fieldset><legend>Where you'd like to stay</legend>
+        <label><input type="radio" name="u" value="a room in the main house" checked><span>Main house</span></label>
+        <label><input type="radio" name="u" value="the two-bedroom house at the back"><span>Two-bedroom house</span></label>
+      </fieldset>
+      <div class="row">
+        <label class="f"><span>Check in</span><input type="date" id="date"></label>
+        <label class="f"><span>Nights</span><select id="nights"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+        <label class="f"><span>Adults</span><select id="ad"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+        <label class="f"><span>Kids</span><select id="kids"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+      </div>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/96897579333">Send request on WhatsApp</a>
+      <p class="small" id="say" aria-live="polite"></p>
+    </form>
+  </section>
+  <section class="guests" id="guests" data-key="guests">
+    <div class="card">
+      <h2>4.8 stars, 253 reviews</h2>
+      <blockquote><p>“The structure reflects traditional Omani architecture, evoking the charm of the past.”</p><cite>Google review</cite></blockquote>
+      <blockquote><p>“A great little place to stay in prep for all your Jebel Shams adventures.”</p><cite>Google review</cite></blockquote>
+      <div class="pics" id="pics"></div>
+    </div>
+  </section>
+  <section class="find" id="find" data-key="find">
+    <div class="card">
+      <h2>Getting here</h2>
+      <p>Al Hayl Street, Jabal Shams, Al Hamra. The road up from Al Hamra is paved most of the way, but a 4x4 makes the last part easier.</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Canyon+Rest+House+Jebel+Shams" target="_blank" rel="noopener">Directions on Google Maps</a> · <a href="tel:+96897579333">+968 9757 9333</a></p>
+      <p class="small">Concept website, built with details from the guest house's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

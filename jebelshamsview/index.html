@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jebel Shams View Stay | Base for the Balcony Walk</title>
+<meta name="description" content="Big, cozy rooms on Jebel Shams, about 10 minutes from the start of the Balcony Walk (W6) and close to the summit trail. Book directly on WhatsApp.">
+<meta name="theme-color" content="#1f3b2d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 28 16 4l14 24z' fill='none' stroke='%231f3b2d' stroke-width='3'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%23f2662a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../vendor/base.css"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script>
+<link rel="modulepreload" href="../vendor/three.module.min.js"><link rel="modulepreload" href="../vendor/three.core.min.js">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#book">Skip to booking</a>
+<header><a class="name" href="#top">Jebel Shams <b>View Stay</b></a><nav aria-label="Main"><a href="#trail">Trails</a><a href="#rooms">Rooms</a><a href="#book">Book</a></nav><div class="hud" aria-hidden="true"><span id="km">0.0 km</span><span id="alt">1,950 m</span></div></header>
+<main id="top">
+  <section class="hero" data-key="hero">
+    <p class="tag">Base camp · Jebel Shams, Oman</p>
+    <h1>Hike all day. Sleep right here.</h1>
+    <p class="lede">After four hours on the Balcony Walk, the last thing you want is the long drive back to Muscat in the dark. Stay up the mountain instead.</p>
+  </section>
+  <section class="trail" id="trail" data-key="trail">
+    <div class="panel">
+      <p class="tag">W6 · Balcony Walk</p>
+      <h2>About 10 minutes to the trailhead</h2>
+      <p>Drive to Al Khitaym, walk the ledge along the canyon wall to the abandoned village of As Sab, and you're back for a hot shower before sunset.</p>
+      <p>Going for the summit trail instead? Its start is close by too.</p>
+    </div>
+  </section>
+  <section class="rooms" id="rooms" data-key="rooms">
+    <div class="panel">
+      <p class="tag">The rooms</p>
+      <h2>Big, tidy and warm</h2>
+      <ul>
+        <li>Large rooms, decorated with care</li>
+        <li>Quiet at night, cold and clear in the morning</li>
+        <li>A grocery shop close by. There's no restaurant, so bring food or pick it up on the way</li>
+      </ul>
+    </div>
+  </section>
+  <section class="book" id="book" data-key="book">
+    <form id="form">
+      <p class="tag">Check availability</p>
+      <h2>Book a room</h2>
+      <div class="row">
+        <label class="f"><span>Arrive</span><input type="date" id="date"></label>
+        <label class="f"><span>Nights</span><select id="nights"><option>1</option><option selected>2</option><option>3</option></select></label>
+        <label class="f"><span>Rooms</span><select id="rooms-n"><option>1</option><option>2</option><option>3</option></select></label>
+        <label class="f"><span>People</span><select id="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      </div>
+      <fieldset><legend>Plan</legend>
+        <label><input type="radio" name="plan" value="Balcony Walk (W6)" checked><span>Balcony Walk</span></label>
+        <label><input type="radio" name="plan" value="the summit trail"><span>Summit trail</span></label>
+        <label><input type="radio" name="plan" value="just relaxing"><span>Just the view</span></label>
+      </fieldset>
+      <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/96897577728">Ask on WhatsApp</a>
+      <p class="small" id="say" aria-live="polite"></p>
+    </form>
+  </section>
+  <section class="said" id="said" data-key="said">
+    <div class="panel">
+      <p class="tag">From guests</p>
+      <blockquote>“Everything feels very authentic and, most importantly, cozy.”</blockquote>
+      <blockquote>“Great location, close to grocery store and starting point of summit trek.”</blockquote>
+      <div class="pics" id="pics"></div>
+      <p class="small"><a href="https://www.google.com/maps/search/?api=1&query=Jebel+Shams+View+Stay" target="_blank" rel="noopener">66C2+77, Jabal Shams · Google Maps</a> · <a href="tel:+96897577728">+968 9757 7728</a></p>
+      <p class="small">Concept website, built with details from the guest house's public listings.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
